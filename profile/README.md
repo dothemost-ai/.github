@@ -2,23 +2,31 @@
   <a href="https://www.dothemost.ai"><img src="assets/most-mark.svg" alt="MOST" height="120"></a>
 </p>
 
-<h3 align="center">AI-Powered Customer Diagnostics for Consumer Brands</h3>
+<h3 align="center">Growth Diagnostics for Consumer Brands</h3>
 
 <p align="center">
   <a href="https://www.dothemost.ai">dothemost.ai</a> ·
   <a href="https://www.dothemost.ai/customer-diagnostics">Customer Diagnostics</a> ·
   <a href="https://www.dothemost.ai/return-on-bravery">Return on Bravery</a> ·
+  <a href="https://www.dothemost.ai/case-studies">Case Studies</a> ·
   <a href="https://www.dothemost.ai/blog">Blog</a> ·
   <a href="https://www.dothemost.ai/team">Team</a>
 </p>
 
 ---
 
-Many brands know their current customers. Few know who they should win next.
+**Find your next source of growth. Know what’s worth scaling.**
 
-As acquisition costs rise, brands often keep investing in the audiences, channels, and creative approaches they already know. Without a clear view of the next customer, the decisions that follow are built on assumptions. We call this the **Unknown Customer Problem™**. MOST helps brands solve it.
+MOST combines proprietary software and expert judgment to identify overlooked growth opportunities for consumer brands. We design and run focused experiments so you know where to invest next.
 
-MOST identifies high-potential audiences and tests the creative and channels most likely to reach them, so you can focus your marketing budget on the strongest growth opportunities. Dashboards show what happened. MOST helps you decide what to test next.
+Many brands know what is working today. Fewer know where to grow next. Brands often rely on what already works, but their next growth opportunity may lie in an overlooked audience, a stronger offer, a missing funnel stage, or better measurement:
+
+- **Customer:** Which audiences offer the strongest growth opportunity?
+- **Offer & experience:** Is the growth constraint who you target, what you offer, or how the customer journey works?
+- **Channels & creative:** Which channels and creative approaches are most worth testing?
+- **Measurement:** How will you know what is actually driving growth?
+
+We call this the **Unknown Customer Problem™**. MOST helps brands solve it. Dashboards show what happened. MOST finds out what works next.
 
 <p align="center">
   <sub>Trusted by ambitious consumer brands</sub><br>
@@ -66,22 +74,24 @@ Read more at [dothemost.ai/return-on-bravery](https://www.dothemost.ai/return-on
 
 ## How MOST works
 
-Proprietary software and expert judgment connect evidence across your business and market to uncover overlooked opportunities and turn them into measurable experiments.
+MOST’s proprietary software connects evidence from your business and market to uncover and prioritize growth hypotheses.
 
-Diagnose first. Scale what works. MOST starts with a low-friction scan, builds conviction through a complete investigation, and stays alongside your team when implementation support will create more value.
+- **Discover.** Connect business and market evidence to uncover opportunities across audiences, offers, channels, and the customer journey.
+- **Prioritize.** Evaluate hypotheses on supporting evidence, growth potential, and feasibility to decide what deserves an experiment.
+- **Experiment & learn.** MOST runs the agreed experiments, measures results, and feeds new evidence back into the next recommendations.
 
 | Step | What it is | What you get |
 |------|------------|--------------|
-| **Growth Scan** | A lightweight diagnostic that surfaces three potential new-customer growth opportunities worth investigating. Free initial diagnostic. No commitment. | Three opportunities to help you see what comes next. |
-| **Breakthrough Brief** | A complete investigation of your customers, marketing, competitors, internal knowledge, and market signals. MOST converts the findings into a prioritized 90-day testing roadmap. | A clear growth roadmap, generally delivered within 72 hours: priority customer segments, creative and messaging directions, recommended channels, controlled, budget-defined experiments, implementation sequence. |
-| **Growth Sprint** | Growth Sprints follow the Breakthrough Brief. Over 90 days, MOST works alongside your team to pressure-test the highest-leverage opportunities without taking ownership away from them. | Roadmap and experiment guidance. Measurement and result evaluation. Ongoing prioritization from new evidence. |
+| **Growth Scan** *(free, optional)* | A free first look. Share your website and work email; a person reviews your scan before it is sent. | One evidence-backed experiment, plus five more opportunities identified but not developed, by the end of the next business day. |
+| **Growth Blueprint** | A focused investigation of your customers, marketing, competitors, and market opportunities, turned into a prioritized 90-day experiment plan. Use it with your own team or continue with MOST through a Growth Sprint. | 12–15 experiments with priority customer opportunities, messaging and creative directions, channels and customer journeys, budgets and responsibilities, success metrics, and a live review with Bryan and the team. |
+| **Growth Sprint** | Puts your Growth Blueprint into action, starting with a three-month engagement. Scope, responsibilities, and monthly fee are agreed before kickoff. | MOST runs the agreed experiments across creative, channels, and the customer journey, measures performance, and updates priorities as evidence comes in. |
 
-Your team and existing partners execute. MOST determines what to prioritize, designs the experiments, defines how success will be measured, and uses the results to guide what comes next. Each experiment produces new data. That data is fed back into MOST’s software and investigative process, improving the next set of recommendations.
+MOST works alongside your team and existing partners, taking responsibility for the experiments agreed in your Growth Sprint. We handle the scoped execution, measure results, and use what we learn to guide the next decisions. Each experiment produces evidence that improves the next set of recommendations. Pricing is on [dothemost.ai](https://www.dothemost.ai/#pricing).
 
-**Is MOST software or consulting?** MOST is a software-enabled growth discovery firm. Clients receive an expert-led investigation and growth roadmap, while our internal technology makes that work faster, more comprehensive, and increasingly repeatable.
+**What kind of company is MOST?** MOST is a Growth Diagnostics company. We combine proprietary software and expert judgment to uncover and prioritize growth opportunities across customers, offers, channels, and the customer journey, then turn them into measurable experiments and, through a Growth Sprint, design and run them alongside your existing team and partners to determine what’s worth scaling.
 
 <a href="https://growthscan.dothemost.ai?utm_source=github&utm_medium=referral&utm_campaign=most-readme"><img src="assets/growth-scan-banner.png" alt="Discover your next customers. Know how to win them. Start your free Growth Scan." width="100%"></a>
-<p align="center"><sub><a href="https://growthscan.dothemost.ai?utm_source=github&utm_medium=referral&utm_campaign=most-readme">Start your free Growth Scan</a> · <a href="https://www.dothemost.ai/demo">See a sample Breakthrough Brief</a></sub></p>
+<p align="center"><sub><a href="https://growthscan.dothemost.ai?utm_source=github&utm_medium=referral&utm_campaign=most-readme">Start your free Growth Scan</a> · <a href="https://www.dothemost.ai/demo/hearty-pint">Explore a Sample Blueprint</a></sub></p>
 
 ## Results
 
@@ -117,7 +127,7 @@ The challenge was creating measurable demand beyond the customers already shoppi
 
 MOST is building software-enabled decision infrastructure for high-stakes consumer growth. We are a small team, and the software is what lets it do the work of a much larger one. A few things about how we engineer:
 
-- **The investigation is the product.** Our internal platform runs Customer Diagnostics as a pipeline. Identify and investigate opportunities, produce the experiment roadmap, and feed results back in. Every client engagement makes the next one faster and more repeatable.
+- **The investigation is the product.** Our internal platform runs Customer Diagnostics as a pipeline. Identify and investigate opportunities, produce the experiment plan, run the experiments, and feed results back in. Every client engagement makes the next one faster and more repeatable.
 - **Agent-native from the start.** Expert judgment is captured systematically. Every repository carries instructions for AI agents alongside instructions for humans, and much of the day-to-day engineering is done with agents in the loop. We spend real effort on the unglamorous parts: verification, verifiable status surfaces, and knowing when an automated result is wrong.
 - **Boring, well-understood infrastructure.** Python and FastAPI on the back end, React and TypeScript on the front end, Postgres with pgvector for retrieval, Astro for the marketing site, frontier LLMs where they earn their place. Deployed on Render, with Supabase behind it.
 - **Evidence over assertion.** The same standard we hold clients to. A fix is not fixed until it has been measured.
@@ -138,11 +148,11 @@ The product repositories are private. This page is the public front door for MOS
 
 Meet the team behind MOST — Bryan Alston, Colin Carrihill, and Matheus Vieira. Different backgrounds, one job: finding the growth everyone else missed. [dothemost.ai/team](https://www.dothemost.ai/team)
 
-Roles open from time to time across engineering, data science, and growth strategy. See [dothemost.ai/careers](https://www.dothemost.ai/careers).
+Roles open from time to time across engineering, data science, and growth strategy. [Get in touch](https://www.dothemost.ai/contact).
 
 ## Contact
 
-MOST works with a small number of teams at a time. If you are interested in a Breakthrough Brief or Growth Sprint, [book a fit call](https://www.dothemost.ai/contact) and tell us what you are trying to solve.
+MOST works with a small number of teams at a time. If you are interested in a Growth Blueprint or Growth Sprint, [book a discovery call](https://www.dothemost.ai/contact) and tell us what you are trying to solve.
 
 - Website: [dothemost.ai](https://www.dothemost.ai)
 - Growth Scan: [growthscan.dothemost.ai](https://growthscan.dothemost.ai)
